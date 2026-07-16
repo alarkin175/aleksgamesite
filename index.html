@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Access Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow"></div>
+
+    <main id="pageShell" class="page-shell">
+      <!-- Login card shown by default -->
+      <section id="loginPanel" class="panel auth-card" aria-label="Secure login">
+        <p class="eyebrow">Access Control</p>
+        <h1>Enter the portal</h1>
+        <p class="subtitle">A futuristic gateway guarded by a secret password.</p>
+
+        <form id="loginForm" class="login-form">
+          <label class="sr-only" for="passwordInput">Password</label>
+          <input
+            id="passwordInput"
+            name="password"
+            type="password"
+            placeholder="Type the password"
+            autocomplete="current-password"
+            required
+          />
+
+          <button type="submit" class="primary-btn">Unlock</button>
+        </form>
+
+        <p id="errorMessage" class="error-message" role="alert"></p>
+      </section>
+
+      <!-- Games card shown after a successful password entry -->
+      <section id="gamesPanel" class="panel games-card hidden" aria-label="Games portal">
+        <header class="site-header">
+          <button id="backButton" class="back-btn" type="button">← Back to Home</button>
+          <div class="site-brand">AleksHTML</div>
+        </header>
+
+        <p class="eyebrow">Welcome</p>
+        <h2>You're in.</h2>
+        <p class="subtitle">Your game portal opens directly inside this site.</p>
+
+        <div class="games-frame-wrap">
+          <div id="gamesFallback" class="games-fallback" role="status">
+            <h3>Games portal ready</h3>
+            <p>CrazyGames may block embedded pages from loading in this browser, so the site opens a direct link for you instead.</p>
+            <a id="playButton" class="play-btn" href="https://www.crazygames.com" target="_blank" rel="noopener noreferrer">Open CrazyGames</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
